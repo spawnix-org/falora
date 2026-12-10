@@ -16,6 +16,7 @@
 
 | Jogo | O que está traduzido | Plataforma | Baixar |
 |---|---|---|---|
+| **Who Pressed Mute on Uncle Marcus?** | Menus, escolhas e legendas em português | Steam no Windows | [Tradução PT-BR Who Pressed Mute on Uncle Marcus?](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Who-Pressed-Mute-on-Uncle-Marcus.exe) |
 | **Murdered: Soul Suspect** | Menus, legendas e diário em português | Steam no Windows | [Tradução PT-BR Murdered: Soul Suspect](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Murdered-Soul-Suspect.exe) |
 
 Em breve: **Don't Starve** (em teste).
