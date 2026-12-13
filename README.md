@@ -1,8 +1,8 @@
 # Falora – Traduções de jogos para PT-BR
 
-**Falora** traduz jogos para o **português do Brasil**, feito pela [Spawnix](https://spawnix.org). Cada tradução vem com um instalador: ele acha o jogo na Steam, guarda um backup dos arquivos originais e aplica a tradução.
+**Falora** traduz jogos para o **português do Brasil**, feito pela [Spawnix](https://spawnix.org). Cada tradução vem com um instalador: ele acha o jogo sozinho, preserva os arquivos originais e aplica a tradução.
 
-*Falora makes Brazilian Portuguese (PT-BR) fan translations for PC games, with a one-click installer that finds the game on Steam and backs up the original files.*
+*Falora makes Brazilian Portuguese (PT-BR) fan translations for games, with a one-click installer that finds the game and keeps the original files safe.*
 
 <p align="center">
   <a href="https://falora.spawnix.org"><b>Site oficial</b></a>
@@ -16,6 +16,7 @@
 
 | Jogo | O que está traduzido | Plataforma | Baixar |
 |---|---|---|---|
+| **Super Mario RPG** | Falas, menus e imagens em português | SMRPG Recomp no Windows | [Tradução PT-BR Super Mario RPG](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Super-Mario-RPG.exe) |
 | **Who Pressed Mute on Uncle Marcus?** | Menus, escolhas e legendas em português | Steam no Windows | [Tradução PT-BR Who Pressed Mute on Uncle Marcus?](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Who-Pressed-Mute-on-Uncle-Marcus.exe) |
 | **Murdered: Soul Suspect** | Menus, legendas e diário em português | Steam no Windows | [Tradução PT-BR Murdered: Soul Suspect](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Murdered-Soul-Suspect.exe) |
 
@@ -24,8 +25,8 @@ Em breve: **Don't Starve** (em teste).
 ## Como instalar
 
 1. Baixe o instalador do jogo (tabela acima).
-2. Abra e siga os passos. O jogo precisa estar instalado pela Steam.
-3. Para voltar ao original, rode o instalador de novo e escolha restaurar.
+2. Abra e siga os passos. O jogo precisa estar instalado pela Steam (o Super Mario RPG, pelo SMRPG Recomp no Recomp Launcher, com o jogo em inglês).
+3. Para voltar ao original, rode o instalador de novo e escolha restaurar (no Super Mario RPG, **Remover tradução**).
 
 > Se aparecer "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
