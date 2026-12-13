@@ -1,68 +1,95 @@
-# Super Mario RPG em Português (PT-BR)
+<div align="center">
 
-<img src="imagens/capa.jpg" alt="Super Mario RPG" width="200" align="right">
+<img src="imagens/capa.jpg" alt="Super Mario RPG" width="180">
 
-Tradução **não oficial** do remake de **Super Mario RPG** (Nintendo Switch, 2023) para o **português do Brasil**, feita pela [Falora](https://falora.spawnix.org). Para jogar no PC pelo **SMRPG Recomp**.
+# Super Mario RPG — Tradução PT-BR
 
-Falas, menus e as imagens com texto do jogo em português, com um instalador que faz tudo sozinho.
+**Tradução para o português do Brasil do remake de Super Mario RPG (Nintendo Switch, 2023), para o port de PC SMRPG Recomp.**
 
-<p>
-  <a href="https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Super-Mario-RPG.exe"><b>⬇ Baixar o instalador</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://falora.spawnix.org/#super-mario-rpg"><b>Site da Falora</b></a>
-</p>
+[![Baixar instalador](https://img.shields.io/badge/Baixar_instalador-Windows-5fe0ff?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Super-Mario-RPG.exe)
 
-<br clear="right">
+![Idioma](https://img.shields.io/badge/idioma-português_(Brasil)-2ea043?style=flat-square)
+![Versão do jogo](https://img.shields.io/badge/versão_do_jogo-1.0.0-555?style=flat-square)
+![Plataforma](https://img.shields.io/badge/plataforma-SMRPG_Recomp-555?style=flat-square)
+[![Release](https://img.shields.io/github/v/release/spawnix-org/falora?style=flat-square&label=release)](https://github.com/spawnix-org/falora/releases/latest)
 
-![Diálogo do Toad em português](imagens/01-dialogo.jpg)
+[Site da Falora](https://falora.spawnix.org/#super-mario-rpg) · [Todas as traduções](../README.md) · [Reportar um problema](https://github.com/spawnix-org/falora/issues)
 
-## O que está traduzido
+</div>
 
-- Todas as falas do jogo: mais de 4.900 diálogos, cartas, placas e escolhas.
-- Menus, itens, golpes, equipamentos, descrições, diário e nomes de lugares.
-- 65 imagens com texto redesenhadas: telas de ajuda, letreiros de batalha (**Perfeito!**, **Combo**, **Fraqueza**) e o minigame dos besouros.
-- As letras com acento que faltavam nas fontes do jogo (ã, õ, ç, Á, Ê…), desenhadas no mesmo estilo.
+![Diálogo em português](imagens/01-dialogo.jpg)
 
-Os nomes de personagens e inimigos ficam como no original em inglês.
+## Visão geral
+
+A tradução cobre o texto do jogo de ponta a ponta: diálogos, menus, descrições e as imagens que trazem texto em inglês. A instalação é feita por um instalador próprio, que localiza o SMRPG Recomp, monta a tradução a partir da cópia do jogo já existente no computador e a aplica como mod, sem modificar os arquivos originais.
+
+## Conteúdo traduzido
+
+| Área | Escopo |
+|---|---|
+| Diálogos | Todas as falas, cartas, placas e escolhas (cerca de 5 mil mensagens) |
+| Interface | Menus, itens, golpes, equipamentos, descrições, diário, álbum e nomes de lugares |
+| Imagens | 65 texturas redesenhadas: telas de ajuda, indicadores de batalha e o minigame dos besouros |
+| Fontes | Caracteres acentuados ausentes nas fontes originais (ã, õ, ç, Á, Ê e outros), criados no mesmo estilo |
+
+Nomes de personagens e de inimigos foram mantidos como na versão em inglês.
+
+## Galeria
 
 | | |
+|:---:|:---:|
+| ![Batalha](imagens/02-batalha.jpg) | ![Equipe](imagens/03-equipe.jpg) |
+| Batalha | Menu da equipe |
+| ![Subida de nível](imagens/04-nivel.jpg) | ![Álbum](imagens/05-album.jpg) |
+| Bônus de subida de nível | Álbum |
+
+## Requisitos
+
+| Item | Requisito |
 |---|---|
-| ![Batalha com o Combo](imagens/02-batalha.jpg) | ![Menu da equipe](imagens/03-equipe.jpg) |
-| ![Bônus ao subir de nível](imagens/04-nivel.jpg) | ![Álbum](imagens/05-album.jpg) |
+| Sistema | Windows 10 ou 11 (64 bits) |
+| Port | [SMRPG Recomp](https://github.com/ElKiro1311/smrpg-recompiled), instalado pelo Recomp Launcher |
+| Jogo | Cópia própria de Super Mario RPG, versão 1.0.0, já preparada pelo port |
+| Idioma do jogo | Inglês (English) — a tradução substitui os textos em inglês |
 
-## O que você precisa
+> [!NOTE]
+> Se o SMRPG Recomp acabou de ser instalado, abra o jogo uma vez pelo Recomp Launcher antes de instalar a tradução. É nesse primeiro início que o port prepara a cópia do jogo.
 
-- PC com Windows.
-- O **SMRPG Recomp** instalado pelo **Recomp Launcher**, com a sua cópia de Super Mario RPG (versão **1.0.0**) já preparada. Se acabou de instalar, abra o jogo uma vez antes.
-- O idioma do jogo em **inglês (English)**: a tradução aparece no lugar do inglês.
+## Instalação
 
-## Como instalar
-
-1. [Baixe o instalador](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Super-Mario-RPG.exe).
-2. Feche o jogo e abra o instalador. Ele encontra o SMRPG Recomp sozinho; se não encontrar, use **Escolher pasta**.
+1. Baixe o [instalador](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Super-Mario-RPG.exe).
+2. Feche o jogo e execute o instalador. A pasta do SMRPG Recomp é localizada automaticamente; se necessário, selecione-a em **Escolher pasta**.
 3. Clique em **Instalar tradução**.
-4. Abra o Super Mario RPG pelo Recomp Launcher.
+4. Inicie o Super Mario RPG pelo Recomp Launcher.
 
-![Instalador da tradução](imagens/instalador.jpg)
+<div align="center">
+  <img src="imagens/instalador.jpg" alt="Instalador da tradução" width="640">
+</div>
 
-> Se aparecer "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
+> [!TIP]
+> Caso o Windows exiba o aviso do SmartScreen ("O Windows protegeu o computador"), clique em **Mais informações** e depois em **Executar assim mesmo**.
 
-![Configurações em português](imagens/06-configuracoes.jpg)
+## Desinstalação
+
+Execute o instalador novamente e clique em **Remover tradução**. O jogo volta ao inglês na próxima vez que for aberto.
 
 ## Como funciona
 
-O instalador não traz nenhum arquivo do jogo. Ele monta a tradução a partir da cópia que o próprio SMRPG Recomp guarda no seu PC e grava o resultado como mod, na pasta `game\mods\Falora-PT-BR`. Os arquivos originais do jogo não são alterados.
+- O instalador **não contém arquivos do jogo**. Ele traz apenas as diferenças da tradução e reconstrói os arquivos traduzidos a partir da cópia do jogo que o SMRPG Recomp mantém no computador.
+- Cada arquivo gerado é conferido por SHA-256 antes de ser gravado.
+- O resultado fica em `game\mods\Falora-PT-BR`, na pasta de mods do port. Os arquivos originais não são alterados.
+- Se a cópia do jogo for de uma versão diferente da 1.0.0, a instalação é interrompida sem nenhuma alteração.
 
-Para voltar ao inglês, abra o instalador e clique em **Remover tradução**.
+![Configurações em português](imagens/06-configuracoes.jpg)
 
-## Achou um erro?
+## Suporte
 
-Texto errado, cortado ou instalador com problema: abra uma [issue](https://github.com/spawnix-org/falora/issues) dizendo onde aconteceu, ou use o botão **Enviar para a Spawnix** que o instalador mostra quando dá erro.
+Para relatar textos incorretos, cortados ou problemas na instalação, abra uma [issue](https://github.com/spawnix-org/falora/issues) informando onde o problema ocorre. Em caso de erro, o próprio instalador oferece a opção **Enviar para a Spawnix**.
 
 ## Créditos
 
-Tradução e instalador: **Spawnix** · [Falora](https://falora.spawnix.org)
+Tradução e instalador: **[Spawnix](https://spawnix.org)** · [Falora](https://falora.spawnix.org)
 
-Super Mario RPG © Nintendo / Square Enix. Esta tradução não é afiliada à Nintendo nem à Square Enix. É preciso ter o jogo original.
+## Aviso legal
 
-[← Todas as traduções da Falora](../README.md)
+Tradução não oficial, sem afiliação com a Nintendo ou a Square Enix. Super Mario RPG © Nintendo / Square Enix. É necessário possuir uma cópia original do jogo.
