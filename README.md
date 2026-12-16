@@ -38,4 +38,4 @@ A Falora não é afiliada aos estúdios dos jogos. É preciso ter o jogo origina
 
 ---
 
-Feito pela [Spawnix](https://spawnix.org) · Outros projetos: [Trofix](https://github.com/spawnix-org/trofix) (conquistas da Steam) · [Voltra](https://github.com/spawnix-org/voltra) (trainers) · [Rukko](https://github.com/spawnix-org/rukko) (xadrez) · [Ludora](https://github.com/spawnix-org/ludora) (notas de jogos) · [Promora](https://github.com/spawnix-org/promora) (promoções da Steam) · [Vértice Invest](https://github.com/spawnix-org/vertice-invest) (investimentos)
+Feito pela [Spawnix](https://spawnix.org) · Outros projetos: [Trofix](https://github.com/spawnix-org/trofix) (conquistas da Steam) · [Voltra](https://github.com/spawnix-org/voltra) (trainers) · [Rukko](https://github.com/spawnix-org/rukko) (xadrez) · [Ludora](https://github.com/spawnix-org/ludora) (notas de jogos) · [Promora](https://github.com/spawnix-org/promora) (promoções da Steam) · [Pulse](https://github.com/spawnix-org/pulse) (monitor de FPS) · [Vértice Invest](https://github.com/spawnix-org/vertice-invest) (investimentos)
