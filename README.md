@@ -16,6 +16,7 @@
 
 | Jogo | O que está traduzido | Plataforma | Baixar |
 |---|---|---|---|
+| **Luigi's Mansion** | Falas, menus e imagens em português | Luigi's Mansion Recompiled no Windows | [Tradução PT-BR Luigi's Mansion](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Luigis-Mansion.exe) |
 | **[Super Mario RPG](super-mario-rpg/)** | Falas, menus e imagens em português ([ver página](super-mario-rpg/)) | SMRPG Recomp no Windows | [Tradução PT-BR Super Mario RPG](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Super-Mario-RPG.exe) |
 | **Who Pressed Mute on Uncle Marcus?** | Menus, escolhas e legendas em português | Steam no Windows | [Tradução PT-BR Who Pressed Mute on Uncle Marcus?](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Who-Pressed-Mute-on-Uncle-Marcus.exe) |
 | **Murdered: Soul Suspect** | Menus, legendas e diário em português | Steam no Windows | [Tradução PT-BR Murdered: Soul Suspect](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Murdered-Soul-Suspect.exe) |
@@ -25,8 +26,8 @@ Em breve: **Don't Starve** (em teste).
 ## Como instalar
 
 1. Baixe o instalador do jogo (tabela acima).
-2. Abra e siga os passos. O jogo precisa estar instalado pela Steam (o Super Mario RPG, pelo SMRPG Recomp no Recomp Launcher, com o jogo em inglês).
-3. Para voltar ao original, rode o instalador de novo e escolha restaurar (no Super Mario RPG, **Remover tradução**).
+2. Abra e siga os passos. O jogo precisa estar instalado pela Steam (o Super Mario RPG, pelo SMRPG Recomp no Recomp Launcher, com o jogo em inglês; o Luigi's Mansion, pelo Luigi's Mansion Recompiled no Recomp Launcher, com o disco americano).
+3. Para voltar ao original, rode o instalador de novo e escolha restaurar (no Super Mario RPG e no Luigi's Mansion, **Remover tradução**).
 
 > Se aparecer "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
