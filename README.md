@@ -17,6 +17,7 @@
 | Jogo | O que está traduzido | Plataforma | Baixar |
 |---|---|---|---|
 | **Luigi's Mansion** | Falas, menus e imagens em português | Luigi's Mansion Recompiled no Windows | [Tradução PT-BR Luigi's Mansion](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Luigis-Mansion.exe) |
+| **BioShock: Legacy Edition** (BioShock Remastered) | Menus, legendas, diários e objetivos em português (vozes em inglês) | Steam no Windows | [Tradução PT-BR BioShock: Legacy Edition](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-BioShock-Legacy-Edition.exe) |
 | **[Super Mario RPG](super-mario-rpg/)** | Falas, menus e imagens em português ([ver página](super-mario-rpg/)) | SMRPG Recomp no Windows | [Tradução PT-BR Super Mario RPG](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Super-Mario-RPG.exe) |
 | **Who Pressed Mute on Uncle Marcus?** | Menus, escolhas e legendas em português | Steam no Windows | [Tradução PT-BR Who Pressed Mute on Uncle Marcus?](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Who-Pressed-Mute-on-Uncle-Marcus.exe) |
 | **Murdered: Soul Suspect** | Menus, legendas e diário em português | Steam no Windows | [Tradução PT-BR Murdered: Soul Suspect](https://github.com/spawnix-org/falora/releases/latest/download/Falora-Traducao-PT-BR-Murdered-Soul-Suspect.exe) |
